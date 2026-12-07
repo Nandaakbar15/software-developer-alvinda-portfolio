@@ -121,6 +121,7 @@ export interface Item {
   icon?: string;
   classes?: Record<string, string>;
   callToAction?: CallToAction;
+  demoLink?: CallToAction;
   image?: Image;
   /** Makes the whole item a link (used by Features2 cards). */
   href?: string;
